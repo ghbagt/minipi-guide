@@ -55,7 +55,7 @@ stop: travel=0.000 m, yaw=0.000 rad
 
 - **Python 数值练习与运控预览**使用标准库。两个视觉章节在普通学习电脑上各建一个虚拟环境。第 04 章提供 Python 3.11/3.12 的 OpenCV 安装命令，第 05 章给出 Python 3.12 的 CPU 版 YOLO 安装和权重获取方式。[OpenCV 依赖](requirements-vision.txt) · [YOLO 依赖](requirements-yolo.txt)
 - **ROS 消息练习**沿用小派部署流程中的 ROS 1 Noetic。独立练习 Master 默认使用回环地址的 11371 端口。只要同一台 Linux 电脑具备 Noetic，便能完成收发实验。实机环节另外连接现场的 Master，先确认控制器、手柄和步态状态。[厂家部署说明](https://hightorque-robotics.github.io/mini-pi-soccer-docs/tutorials/)
-- **网络与 AI 学习**　需要课程提供的 VPN 入口时使用下方链接。GPT 充值请咨询老师。[VPN 注册链接](https://sakuracat.com/#/register?code=AozaQEJx)
+- **网络与 AI 学习**　需要课程提供的 VPN 入口时使用下方链接。GPT 充值请咨询2797687455。[VPN 注册链接](https://sakuracat.com/#/register?code=AozaQEJx)
 
 ## 怎样用好每一步
 
